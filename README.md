@@ -1,14 +1,10 @@
 # Ahoj! 👋  
-I'm a self-taught and passionate **Java Developer**, currently focused on Minecraft plugins/mods development, especially for VR
+I'm a self-taught and passionate **Java Developer**, currently focused on VR development and Minecraft modding
 
-## 🎮 Projects & Demos  
-Check out my [YouTube channel](https://www.youtube.com/channel/UCPlvJUaG6ZfdYasCjSFHoqw) where I showcase demos and progress on some of my projects:
+## Projects & Demos  
+My current main project: [VisorModStudio](https://github.com/VisorModStudio)
 
-<p align="center">
-  <a href="https://www.youtube.com/channel/UCPlvJUaG6ZfdYasCjSFHoqw" target="_blank">
-    <img width="150px" src="https://static.vecteezy.com/system/resources/thumbnails/022/721/714/small/youtube-logo-for-popular-online-media-content-creation-website-and-application-free-png.png" alt="YouTube">
-  </a>
-</p>
+Check out my [YouTube channel](https://www.youtube.com/channel/UCPlvJUaG6ZfdYasCjSFHoqw)
 
 ---
 
