@@ -10,7 +10,7 @@ Check out my [YouTube channel](https://www.youtube.com/channel/UCPlvJUaG6ZfdYasC
 
 ## 📊 GitHub Stats
 
-[![Phoenix-Ra's GitHub Stats](https://www.githubstats.tech/api/card?username=Phoenix-Ra&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
+[![Phoenix-Ra's GitHub Stats](https://www.githubstats.tech/api/card?username=Phoenix-Ra&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=0&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Phoenix-Ra&size_weight=0.5&count_weight=0.5&langs_count=8&theme=radical)
 
